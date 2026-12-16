@@ -1,0 +1,88 @@
+import java.util.Scanner;
+
+class task{
+    public static void main(String[]  args){
+
+
+//        Operators
+
+// 1 ques
+//   int a =123;
+//   int last=a%10;
+//   System.out.print(last);
+//2 ques
+//   int remove=a/10;
+//   System.out.println(remove);
+
+//3 ques
+//    int last=a%100;
+//    System.out.print(last);
+
+//4 ques
+//        Scanner sc = new Scanner(System.in);
+//                System.out.print("Enter number: ");
+//                int a = sc.nextInt();
+//                int m = ( a / 100) % 10;
+//                int square = m*m;
+//                System.out.print(square);
+//
+
+//5 ques
+//     int a=10,b=15,c=14;
+//        System.out.print();...
+
+//6 swap...
+//7
+//                Scanner sc = new Scanner(System.in);
+//                System.out.print("Enter weight: ");
+//                double weight = sc.nextDouble();
+//                System.out.print("Enter height: ");
+//                double height = sc.nextDouble();
+//                double bmi = weight/((height / 100) * 2);
+//                System.out.println("BMI is:"+bmi);
+
+//8 ques
+//                int a = 1234;
+//                int b =a/1000*1000;
+//                int c =(a / 100) % 10* 100;
+//                int d =(a/ 10) % 10 *10;
+//                int e =a% 10;
+//                System.out.print(b +"+" +c + "+" + d + "+"+ e);
+
+//9 ques
+//                Scanner sc = new Scanner(System.in);
+//                System.out.print("Enter radius:");
+//                double r = sc.nextDouble();
+//                System.out.print("Enter height:");
+//                double h = sc.nextDouble();
+//                double volume = 3.14 * r * r * h;
+//                System.out.print("Volume of cylinder:"+volume);
+
+
+//10
+//        Scanner sc = new Scanner(System.in);
+//        System.out.print("Enter Length:");
+//        double l = sc.nextDouble();
+//        System.out.print("Enter breadth:");
+//        double b = sc.nextDouble();
+//        System.out.print("Enter height:");
+//        double h = sc.nextDouble();
+//        double vol =l*b*h;
+//        System.out.print("Volume of cuboid:"+vol);
+
+
+//11
+//        Scanner sc = new Scanner(System.in);
+//        System.out.print("Enter height:");
+//        double cm = sc.nextDouble();
+//        double feet = cm / 30.48;
+//        System.out.print("feet:"+feet);
+
+    }
+        }
+
+
+
+
+
+
